@@ -1,0 +1,2 @@
+Enter a comment to classify for toxicity,Toxicity Labels,timestamp
+"I love you, have a great day!","{""label"": ""toxic"", ""confidences"": [{""label"": ""toxic"", ""confidence"": 1.0}, {""label"": ""obscene"", ""confidence"": 1.0}, {""label"": ""threat"", ""confidence"": 1.0}, {""label"": ""insult"", ""confidence"": 1.0}, {""label"": ""identity_hate"", ""confidence"": 1.0}, {""label"": ""severe_toxic"", ""confidence"": 0.0}]}",2025-06-08 10:23:30.799398
